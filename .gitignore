@@ -1,0 +1,22 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!*.tfvars.example
+# Runtime data and logs
+volumes/
+data/
+logs/
+*.log
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
